@@ -38,7 +38,7 @@ export default function IndiaMap() {
         doubleClickZoom={true}
         touchZoomRotate={true}
         style={{ width: "100%", height: "100%" }}
-        mapStyle="https://tiles.stadiamaps.com/styles/alidade_satellite.json"
+        mapStyle="https://demotiles.maplibre.org/style.json"
       >
         <NavigationControl position="top-right" />
 
